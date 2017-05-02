@@ -1,7 +1,7 @@
 # Overview
 The initial doc is how to set it up in a Python virtual environment. This is useful as Python 2.7.9 or greater is required to avoid HSI errors when running the client.
 
-Use of the client requires a REN-ISAC API token. If you already possess a token for SES (CIF) token, that works. If not a token can be generated at https://ses.ren-isac.net/Minimal/Apikeys.html.
+Use of the client requires a REN-ISAC API token. If you already possess a token for SES (CIF) token, that works. If not see the REN-ISAC PDNSSDK wiki page.
 
 ## Installation (Python virtual environment)
 
