@@ -36,7 +36,6 @@ source .bashrc
 mkvirtualenv -p /usr/local/lib/python2.7.9/bin/python ri
 pip install pip --upgrade
 pip install ri_pdnssdk
-export PDNS_REMOTE=https://pdns.ren-isac.net
 export PDNS_TOKEN=<your api key here>
 deactivate
 ```
